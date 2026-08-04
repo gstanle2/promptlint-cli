@@ -1,0 +1,14 @@
+[project]
+name = "promptlint-cli"
+version = "0.1.0"
+description = "Structural linter for Markdown prompt files"
+authors = [{ name = "Hannah Walker" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+promptlint = "promptlint:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
